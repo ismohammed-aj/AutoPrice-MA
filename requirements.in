@@ -1,0 +1,22 @@
+# Data Manipulation
+pandas>=2.3.3
+numpy>=2.3.4
+
+# Data Visualization
+matplotlib
+seaborn
+
+# Machine Learning
+scikit-learn
+
+# MLOps
+mlflow
+SQLAlchemy
+
+# Jupyter Environment
+jupyter
+ipykernel
+notebook
+
+# Testing
+pytest
