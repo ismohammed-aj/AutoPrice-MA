@@ -1,0 +1,12 @@
+Metric,Value
+Original Rows,101896.0
+Final Rows,73803.0
+Removed Rows,28093.0
+Original Columns,15.0
+Final Columns,18.0
+Data Retention (%),72.43
+Data Removal (%),27.57
+Quality Checks,17.0
+Passed Checks,17.0
+Failed Checks,0.0
+Validation Success (%),100.0

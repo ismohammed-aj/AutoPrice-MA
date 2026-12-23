@@ -1,0 +1,9 @@
+Experiment,Log_Target,Min_Frequency,n_estimators,learning_rate,max_depth,subsample,colsample_bytree,min_child_weight,reg_alpha,reg_lambda,objective,tree_method,random_state,n_jobs
+01_Baseline,False,10,300,0.05,7,0.8,0.8,1,0.0,1.0,reg:squarederror,hist,42,2
+02_More_Trees,False,10,600,0.05,7,0.8,0.8,1,0.0,1.0,reg:squarederror,hist,42,2
+03_Deeper_Trees,False,10,450,0.05,9,0.8,0.8,1,0.0,1.0,reg:squarederror,hist,42,2
+04_Regularized,False,10,600,0.04,8,0.8,0.8,5,0.5,5.0,reg:squarederror,hist,42,2
+05_Log_Target,True,10,300,0.05,7,0.8,0.8,1,0.0,1.0,reg:squarederror,hist,42,2
+06_Log_Advanced,True,10,700,0.04,8,0.8,0.8,3,0.0,1.0,reg:squarederror,hist,42,2
+07_Rare_Threshold_5,False,5,450,0.05,8,0.8,0.8,1,0.0,1.0,reg:squarederror,hist,42,2
+08_Absolute_Error,False,10,500,0.05,8,0.8,0.8,1,0.0,1.0,reg:absoluteerror,hist,42,2

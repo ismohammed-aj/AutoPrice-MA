@@ -1,0 +1,50 @@
+Feature_1,Feature_2,Correlation,Absolute_Correlation
+Year,Year,,
+Year,Mileage,-0.27584162708566284,0.27584162708566284
+Year,Fiscal Power,-0.05060601466214139,0.05060601466214139
+Year,Number of Doors,0.060525962525603,0.060525962525603
+Year,Year_Is_Grouped,-0.18045090390624205,0.18045090390624205
+Year,Mileage_Is_Open,-0.13911987356410271,0.13911987356410271
+Year,Fiscal_Power_Is_Open,0.014352438786177762,0.014352438786177762
+Mileage,Year,,
+Mileage,Mileage,,
+Mileage,Fiscal Power,0.061179175332614785,0.061179175332614785
+Mileage,Number of Doors,0.047972114859789854,0.047972114859789854
+Mileage,Year_Is_Grouped,5.616572748989297e-05,5.616572748989297e-05
+Mileage,Mileage_Is_Open,0.33975933876062886,0.33975933876062886
+Mileage,Fiscal_Power_Is_Open,-0.013575081201641004,0.013575081201641004
+Fiscal Power,Year,,
+Fiscal Power,Mileage,,
+Fiscal Power,Fiscal Power,,
+Fiscal Power,Number of Doors,-0.041253571128194756,0.041253571128194756
+Fiscal Power,Year_Is_Grouped,0.021640000238887767,0.021640000238887767
+Fiscal Power,Mileage_Is_Open,0.01142754424249096,0.01142754424249096
+Fiscal Power,Fiscal_Power_Is_Open,0.6076975066089455,0.6076975066089455
+Number of Doors,Year,,
+Number of Doors,Mileage,,
+Number of Doors,Fiscal Power,,
+Number of Doors,Number of Doors,,
+Number of Doors,Year_Is_Grouped,-0.034698193470044554,0.034698193470044554
+Number of Doors,Mileage_Is_Open,-0.020272230900613537,0.020272230900613537
+Number of Doors,Fiscal_Power_Is_Open,-0.015551940432492643,0.015551940432492643
+Year_Is_Grouped,Year,,
+Year_Is_Grouped,Mileage,,
+Year_Is_Grouped,Fiscal Power,,
+Year_Is_Grouped,Number of Doors,,
+Year_Is_Grouped,Year_Is_Grouped,,
+Year_Is_Grouped,Mileage_Is_Open,0.03439981063468183,0.03439981063468183
+Year_Is_Grouped,Fiscal_Power_Is_Open,0.018124686251197127,0.018124686251197127
+Mileage_Is_Open,Year,,
+Mileage_Is_Open,Mileage,,
+Mileage_Is_Open,Fiscal Power,,
+Mileage_Is_Open,Number of Doors,,
+Mileage_Is_Open,Year_Is_Grouped,,
+Mileage_Is_Open,Mileage_Is_Open,,
+Mileage_Is_Open,Fiscal_Power_Is_Open,0.023027828267862756,0.023027828267862756
+Fiscal_Power_Is_Open,Year,,
+Fiscal_Power_Is_Open,Mileage,,
+Fiscal_Power_Is_Open,Fiscal Power,,
+Fiscal_Power_Is_Open,Number of Doors,,
+Fiscal_Power_Is_Open,Year_Is_Grouped,,
+Fiscal_Power_Is_Open,Mileage_Is_Open,,
+Fiscal_Power_Is_Open,Fiscal_Power_Is_Open,,

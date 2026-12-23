@@ -1,0 +1,4 @@
+Threshold,Original Categories,New Categories,Grouped Observations,Grouped Percentage (%),Rare Group Median Price,Rare Group Median Age,Distinct Brands in Rare Group
+5,945,579,749,1.2686529243381495,90000.0,15.0,64
+10,945,446,1623,2.74903030200376,87000.0,15.0,67
+20,945,344,3056,5.176239434949779,90000.0,14.0,72

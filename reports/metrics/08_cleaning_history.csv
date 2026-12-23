@@ -1,0 +1,7 @@
+Operation,Rows Before,Rows After,Rows Removed,Removed (%),Retention (%)
+Original Dataset,101896,101896,0,0.0,100.0
+Remove Missing Target,101896,76413,25483,25.01,74.99
+Remove Exact Duplicates,76413,74670,1743,2.28,73.28
+Apply Price Range Filtering,74670,73804,866,1.16,72.43
+Transform Numerical Features,73804,73804,0,0.0,72.43
+Remove Malformed Records,73804,73803,1,0.0,72.43

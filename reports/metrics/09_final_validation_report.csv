@@ -1,0 +1,18 @@
+Validation Rule,Status
+No missing target values,PASS
+No missing brands,PASS
+No missing models,PASS
+No missing mileage,PASS
+No exact duplicate records,PASS
+Valid price range,PASS
+Valid manufacturing years,PASS
+Valid mileage values,PASS
+Valid fiscal power,PASS
+Valid fuel categories,PASS
+Valid gearbox categories,PASS
+Valid grouped year indicator,PASS
+Valid mileage indicator,PASS
+Valid fiscal power indicator,PASS
+Expected number of columns,PASS
+Original prices preserved,PASS
+Row count consistent with cleaning history,PASS

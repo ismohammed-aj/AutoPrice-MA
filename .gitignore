@@ -46,3 +46,16 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Local MLflow tracking
+mlflow_tracking/
+
+# Backup notebooks
+notebooks/*_backup.ipynb
+
+# Sensitive configuration
+.env.*
+!.env.example
+# Publish the final champion model
+!models/champion/
+!models/champion/**

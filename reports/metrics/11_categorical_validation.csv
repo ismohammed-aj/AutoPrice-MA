@@ -1,0 +1,9 @@
+Validation Rule,Status
+Valid fuel categories,PASS
+Valid gearbox categories,PASS
+No missing brands,PASS
+No missing models,PASS
+No missing mileage,PASS
+Numeric brands preserved,PASS
+No exact duplicates,PASS
+No unexpected row loss,PASS

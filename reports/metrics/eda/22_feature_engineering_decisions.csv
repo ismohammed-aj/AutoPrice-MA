@@ -1,0 +1,19 @@
+Feature,Proposed Treatment,Status
+Brand,Categorical encoding,Evaluate
+Model,Rare category and encoding evaluation,Evaluate
+Year,Create Vehicle_Age,Transform
+Mileage,Create Estimated_Annual_Mileage,Transform
+Fiscal Power,Numerical imputation,Preprocess
+Condition,Compare ordinal and one-hot encoding,Evaluate
+Gearbox,Binary encoding,Transform
+Fuel,One-hot encoding,Transform
+Equipment,Extract individual equipment features,Transform
+Number of Doors,Categorical imputation,Preprocess
+Origin,Missing category and encoding,Preprocess
+First Owner,Missing category and encoding,Preprocess
+Location,Evaluate categorical encoding,Evaluate
+Sector,Evaluate predictive contribution,Evaluate
+Year_Is_Grouped,Evaluate binary indicator,Evaluate
+Mileage_Is_Open,Evaluate binary indicator,Evaluate
+Fiscal_Power_Is_Open,Evaluate binary indicator,Evaluate
+Price,Compare original and log target,Target

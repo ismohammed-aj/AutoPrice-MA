@@ -1,0 +1,7 @@
+Feature,Data_Type,Missing_Count,Missing_Percentage,Unique_Values
+First Owner,str,7386,12.510374498213045,2
+Origin,str,6591,11.16380697505039,4
+Number of Doors,float64,5809,9.83925879503379,2
+Condition,str,1717,2.9082470909060114,7
+Fiscal Power,float64,161,0.27270109588577046,38
+Sector,str,142,0.24051897897999627,808

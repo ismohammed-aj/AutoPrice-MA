@@ -1,0 +1,925 @@
+Feature_Index,Feature_Name
+0,num__Vehicle_Age
+1,num__Mileage
+2,num__Estimated_Annual_Mileage
+3,num__Fiscal Power
+4,num__missingindicator_Fiscal Power
+5,flags__Year_Is_Grouped
+6,flags__Mileage_Is_Open
+7,flags__Fiscal_Power_Is_Open
+8,cat__Brand_111
+9,cat__Brand_112
+10,cat__Brand_72
+11,cat__Brand_73
+12,cat__Brand_74
+13,cat__Brand_75
+14,cat__Brand_76
+15,cat__Brand_77
+16,cat__Brand_97
+17,cat__Brand_99
+18,cat__Brand_AC
+19,cat__Brand_Alfa Romeo
+20,cat__Brand_Audi
+21,cat__Brand_Autres
+22,cat__Brand_BMW
+23,cat__Brand_BYD
+24,cat__Brand_Bentley
+25,cat__Brand_Cadillac
+26,cat__Brand_Changhe
+27,cat__Brand_Chery
+28,cat__Brand_Chevrolet
+29,cat__Brand_Chrysler
+30,cat__Brand_Citroen
+31,cat__Brand_Cupra
+32,cat__Brand_DFSK
+33,cat__Brand_DS
+34,cat__Brand_Dacia
+35,cat__Brand_Daewoo
+36,cat__Brand_Daihatsu
+37,cat__Brand_Dodge
+38,cat__Brand_Fiat
+39,cat__Brand_Force
+40,cat__Brand_Ford
+41,cat__Brand_Foton
+42,cat__Brand_GMC
+43,cat__Brand_Geely
+44,cat__Brand_Honda
+45,cat__Brand_Hummer
+46,cat__Brand_Hyundai
+47,cat__Brand_Infiniti
+48,cat__Brand_Isuzu
+49,cat__Brand_Iveco
+50,cat__Brand_Jaguar
+51,cat__Brand_Jeep
+52,cat__Brand_Kia
+53,cat__Brand_Lancia
+54,cat__Brand_Land Rover
+55,cat__Brand_Lexus
+56,cat__Brand_MINI
+57,cat__Brand_Mahindra
+58,cat__Brand_Maserati
+59,cat__Brand_Masey Ferguson
+60,cat__Brand_Mazda
+61,cat__Brand_Mercedes-Benz
+62,cat__Brand_Mitsubishi
+63,cat__Brand_Nissan
+64,cat__Brand_Opel
+65,cat__Brand_Peugeot
+66,cat__Brand_Porsche
+67,cat__Brand_Renault
+68,cat__Brand_Rover
+69,cat__Brand_Seat
+70,cat__Brand_Skoda
+71,cat__Brand_Smart
+72,cat__Brand_Ssangyong
+73,cat__Brand_Subaru
+74,cat__Brand_Suzuki
+75,cat__Brand_Tesla
+76,cat__Brand_Toyota
+77,cat__Brand_UFO
+78,cat__Brand_Volkswagen
+79,cat__Brand_Volvo
+80,cat__Brand_Zotye
+81,cat__Condition_Damaged
+82,cat__Condition_Excellent
+83,cat__Condition_Fair
+84,cat__Condition_For Parts
+85,cat__Condition_Good
+86,cat__Condition_New
+87,cat__Condition_Very Good
+88,cat__Condition___MISSING__
+89,cat__Fuel_Diesel
+90,cat__Fuel_Electric
+91,cat__Fuel_Hybrid
+92,cat__Fuel_LPG
+93,cat__Fuel_Petrol
+94,cat__Origin_Car not yet customs-cleared
+95,cat__Origin_Customs-cleared car
+96,cat__Origin_Imported New
+97,cat__Origin_WW in Morocco
+98,cat__Origin___MISSING__
+99,cat__First Owner_No
+100,cat__First Owner_Yes
+101,cat__First Owner___MISSING__
+102,cat__Number of Doors_3
+103,cat__Number of Doors_5
+104,cat__Number of Doors___MISSING__
+105,cat__Location_Aarab Sebbah Ziz
+106,cat__Location_Abteh
+107,cat__Location_Adar
+108,cat__Location_Afourar
+109,cat__Location_Agadir
+110,cat__Location_Agadir Melloul
+111,cat__Location_Agdz
+112,cat__Location_Aghbala
+113,cat__Location_Aghbalou N'kerdous
+114,cat__Location_Agourai
+115,cat__Location_Aguelmous
+116,cat__Location_Ahfir
+117,cat__Location_Ahlaf
+118,cat__Location_Ain Aouda
+119,cat__Location_Ain Attig
+120,cat__Location_Ain Bni Mathar
+121,cat__Location_Ain Cheggag
+122,cat__Location_Ain Harrouda
+123,cat__Location_Ain Legdah
+124,cat__Location_Ain Leuh
+125,cat__Location_Ain Sbit
+126,cat__Location_Ain Taoujdate
+127,cat__Location_Ain Tizgha
+128,cat__Location_Ait Amira
+129,cat__Location_Ait Baha
+130,cat__Location_Ait Ishaq
+131,cat__Location_Ait Melloul
+132,cat__Location_Ait Mimoun
+133,cat__Location_Ait Ouribel
+134,cat__Location_Ait Ourir
+135,cat__Location_Akka
+136,cat__Location_Aklim
+137,cat__Location_Aknoul
+138,cat__Location_Al Aaroui
+139,cat__Location_Al Firdaous
+140,cat__Location_Al Haouz
+141,cat__Location_Al Hoceima
+142,cat__Location_Al Oioun Sidi Mellouk
+143,cat__Location_Alnif
+144,cat__Location_Ameur Seflia
+145,cat__Location_Amizmiz
+146,cat__Location_Anjra
+147,cat__Location_Aoulouz
+148,cat__Location_Aqesri
+149,cat__Location_Aquouass Briech
+150,cat__Location_Arbaoua
+151,cat__Location_Arfoud
+152,cat__Location_Asilah
+153,cat__Location_Assa
+154,cat__Location_Assa zag
+155,cat__Location_Azemmour
+156,cat__Location_Azilal
+157,cat__Location_Azrou
+158,cat__Location_Bab Taza
+159,cat__Location_Barkine
+160,cat__Location_Bejaad
+161,cat__Location_Belfaa
+162,cat__Location_Ben Ahmed
+163,cat__Location_Ben Guerir
+164,cat__Location_Beni Malek
+165,cat__Location_Benslimane
+166,cat__Location_Berkane
+167,cat__Location_Berrechid
+168,cat__Location_Bhalil
+169,cat__Location_Biougra
+170,cat__Location_Bir Ennasr
+171,cat__Location_Bir Jdid
+172,cat__Location_Bir Tam Tam
+173,cat__Location_Bni Ansar
+174,cat__Location_Bni Ayat
+175,cat__Location_Bni Drar
+176,cat__Location_Bni Tadjite
+177,cat__Location_Bouanane
+178,cat__Location_Bouarfa
+179,cat__Location_Boudnib
+180,cat__Location_Boufkrane
+181,cat__Location_Bouizakarne
+182,cat__Location_Boujdour
+183,cat__Location_Boujniba
+184,cat__Location_Boukhalef
+185,cat__Location_Boulemane
+186,cat__Location_Boulmane
+187,cat__Location_Boumalne-Dadès
+188,cat__Location_Boumia
+189,cat__Location_Bouskoura
+190,cat__Location_Bousselham
+191,cat__Location_Bouznika
+192,cat__Location_Brachoua
+193,cat__Location_Bradia
+194,cat__Location_Béni Mellal
+195,cat__Location_Béni Yakhlef
+196,cat__Location_Cabo Negro
+197,cat__Location_Cap de l'eau
+198,cat__Location_Casablanca
+199,cat__Location_Chefchaouen
+200,cat__Location_Chellalate
+201,cat__Location_Chichaoua
+202,cat__Location_Chtouka
+203,cat__Location_Dakhla
+204,cat__Location_Daoura
+205,cat__Location_Dar Bel Amri
+206,cat__Location_Dar Bni Karrich
+207,cat__Location_Dar Bouazza
+208,cat__Location_Dar Gueddari
+209,cat__Location_Dar Ould Zidouh
+210,cat__Location_Dcheira
+211,cat__Location_Dcheïra El Jihadia
+212,cat__Location_Debdou
+213,cat__Location_Demnate
+214,cat__Location_Deroua
+215,cat__Location_Dir El Ksiba
+216,cat__Location_Driouch
+217,cat__Location_Echemmaia
+218,cat__Location_El Borouj
+219,cat__Location_El Gara
+220,cat__Location_El Guerdane
+221,cat__Location_El Hajeb
+222,cat__Location_El Jadida
+223,cat__Location_El Kelâa des Sraghna
+224,cat__Location_El Ksiba
+225,cat__Location_El Mansouria
+226,cat__Location_El Menzel
+227,cat__Location_El Outia
+228,cat__Location_Er-Rich
+229,cat__Location_Er-Rissani
+230,cat__Location_Errachidia
+231,cat__Location_Errahma
+232,cat__Location_Es-Semara
+233,cat__Location_Essaouira
+234,cat__Location_Ezzhiliga
+235,cat__Location_Farkhana
+236,cat__Location_Fask
+237,cat__Location_Fdalate
+238,cat__Location_Figuig
+239,cat__Location_Fnideq
+240,cat__Location_Foum El Oued
+241,cat__Location_Foum Jemaa
+242,cat__Location_Fquih Ben Saleh
+243,cat__Location_Fès
+244,cat__Location_Ghafsai
+245,cat__Location_Ghmate
+246,cat__Location_Guelmim
+247,cat__Location_Guercif
+248,cat__Location_Guigou
+249,cat__Location_Gzenaya Al Janoubia
+250,cat__Location_Had Dra
+251,cat__Location_Had Kourt
+252,cat__Location_Had Soualem
+253,cat__Location_Hassi Berkane
+254,cat__Location_Houara Oulad Raho
+255,cat__Location_Hrara
+256,cat__Location_Ifrane
+257,cat__Location_Ifrane Atlas Saghir
+258,cat__Location_Imi Ouaddar
+259,cat__Location_Imintanoute
+260,cat__Location_Imouzzer
+261,cat__Location_Imouzzer Marmoucha
+262,cat__Location_Imouzzer-Kendar
+263,cat__Location_Imzouren
+264,cat__Location_Inchaden
+265,cat__Location_Inzegan
+266,cat__Location_Issaguen
+267,cat__Location_Itzer
+268,cat__Location_Jamaat Shaim
+269,cat__Location_Jemaa Shaim
+270,cat__Location_Jorf El Melha
+271,cat__Location_Jrada
+272,cat__Location_Kalaat M'gouna
+273,cat__Location_Karia Ba Mohamed
+274,cat__Location_Kasba Tadla
+275,cat__Location_Kattara
+276,cat__Location_Khemisset
+277,cat__Location_Khemisset Chaouia
+278,cat__Location_Khouribga
+279,cat__Location_Khénifra
+280,cat__Location_Ksar el-Kebir
+281,cat__Location_Ksar es-Seghir
+282,cat__Location_Kénitra
+283,cat__Location_Laaounate
+284,cat__Location_Laattaouia
+285,cat__Location_Laattaouia Ech-Chaybia
+286,cat__Location_Lakhiaita
+287,cat__Location_Lakhoualqa
+288,cat__Location_Laouamra
+289,cat__Location_Larache
+290,cat__Location_Laâyoune
+291,cat__Location_Laäyoune Ain Tizgha
+292,cat__Location_Loudaya
+293,cat__Location_Loulad
+294,cat__Location_Lqliaa
+295,cat__Location_M'haya
+296,cat__Location_Marchouch
+297,cat__Location_Marrakech
+298,cat__Location_Martil
+299,cat__Location_Mdiq
+300,cat__Location_Mechra Bel Ksiri
+301,cat__Location_Mediouna
+302,cat__Location_Mehdia
+303,cat__Location_Meknassa Acharqia
+304,cat__Location_Meknassa Al Gharbia
+305,cat__Location_Meknès
+306,cat__Location_Mers El Kheir
+307,cat__Location_Merzouga
+308,cat__Location_Midar
+309,cat__Location_Midelt
+310,cat__Location_Mirleft
+311,cat__Location_Missour
+312,cat__Location_Mkansa
+313,cat__Location_Mohammedia
+314,cat__Location_Moulay Abdallah
+315,cat__Location_Moulay Bouazza
+316,cat__Location_Moulay Bousselham
+317,cat__Location_Moulay Driss Zerhoun
+318,cat__Location_Moulay Yaccoub
+319,cat__Location_Moulay Yaâcoub
+320,cat__Location_Mrir't
+321,cat__Location_Méchouar Fès Jdid
+322,cat__Location_N'khila
+323,cat__Location_Nador
+324,cat__Location_Naima
+325,cat__Location_Naour
+326,cat__Location_Nouaceur
+327,cat__Location_Oualidia
+328,cat__Location_Ouarzazate
+329,cat__Location_Ouazzane
+330,cat__Location_Oued Amlil
+331,cat__Location_Oued Ifrane
+332,cat__Location_Oued Laou
+333,cat__Location_Oued Zem
+334,cat__Location_Ouislane
+335,cat__Location_Oujda
+336,cat__Location_Oulad Abbou
+337,cat__Location_Oulad Aissa
+338,cat__Location_Oulad Frej
+339,cat__Location_Oulad Ghanem
+340,cat__Location_Ouled Ayad
+341,cat__Location_Ouled Berhil
+342,cat__Location_Ouled Teïma
+343,cat__Location_Oulmes
+344,cat__Location_Ourika
+345,cat__Location_Outat El Haj
+346,cat__Location_Rabat
+347,cat__Location_Ras Ain Rhamna
+348,cat__Location_Ratba
+349,cat__Location_Ribat el Kheir
+350,cat__Location_Rissani
+351,cat__Location_Rommani
+352,cat__Location_Saada
+353,cat__Location_Saadla
+354,cat__Location_Sabaa Aiyoun
+355,cat__Location_Safi
+356,cat__Location_Saidia
+357,cat__Location_Salé
+358,cat__Location_Sebt Ennabour
+359,cat__Location_Sebt Gzoula
+360,cat__Location_Sefrou
+361,cat__Location_Selouane
+362,cat__Location_Settat
+363,cat__Location_Sid L'mokhtar
+364,cat__Location_Sidi Abderrazak
+365,cat__Location_Sidi Aissa Ben Ali
+366,cat__Location_Sidi Ali Ben Hamdouche
+367,cat__Location_Sidi Allal El Bahraoui
+368,cat__Location_Sidi Allal Tazi
+369,cat__Location_Sidi Bennour
+370,cat__Location_Sidi Bibi
+371,cat__Location_Sidi Bou Othmane
+372,cat__Location_Sidi Bouknadel
+373,cat__Location_Sidi Bouzid
+374,cat__Location_Sidi Hajjaj
+375,cat__Location_Sidi Ifni
+376,cat__Location_Sidi Jaber
+377,cat__Location_Sidi Kacem
+378,cat__Location_Sidi Ouassay
+379,cat__Location_Sidi Rahal
+380,cat__Location_Sidi Slimane
+381,cat__Location_Sidi Slimane Echcharraa
+382,cat__Location_Sidi Smail
+383,cat__Location_Sidi Taibi
+384,cat__Location_Sidi Yahya
+385,cat__Location_Sidi Yahya El Gharb
+386,cat__Location_Sidi Yahya Zaer
+387,cat__Location_Skhirat
+388,cat__Location_Skhour Rhamna
+389,cat__Location_Skoura M'daz
+390,cat__Location_Souk El Arbaa
+391,cat__Location_Souk Sebt Ouled Nemma
+392,cat__Location_Souk Tlet El Gharb
+393,cat__Location_Steha
+394,cat__Location_Tafersit
+395,cat__Location_Tafraout
+396,cat__Location_Taghazout
+397,cat__Location_Taghzout
+398,cat__Location_Tahannaout
+399,cat__Location_Tahla
+400,cat__Location_Taliouine
+401,cat__Location_Talmest
+402,cat__Location_Talsint
+403,cat__Location_Tamallalt
+404,cat__Location_Tamaris
+405,cat__Location_Tamazouzte
+406,cat__Location_Tamensourt
+407,cat__Location_Tameslohte
+408,cat__Location_Tamesna
+409,cat__Location_Tamri
+410,cat__Location_Tan-Tan
+411,cat__Location_Tanger
+412,cat__Location_Taounate
+413,cat__Location_Taourirt
+414,cat__Location_Tarfaya
+415,cat__Location_Targuist
+416,cat__Location_Taroudant
+417,cat__Location_Tata
+418,cat__Location_Tataoute
+419,cat__Location_Taza
+420,cat__Location_Taznakht
+421,cat__Location_Temara
+422,cat__Location_Temsamane
+423,cat__Location_Temsia
+424,cat__Location_Tendrara
+425,cat__Location_Thar Es-Souk
+426,cat__Location_Tiddas
+427,cat__Location_Tifelt
+428,cat__Location_Tighirt
+429,cat__Location_Tikiouine
+430,cat__Location_Tinejdad
+431,cat__Location_Tinghir
+432,cat__Location_Tissa
+433,cat__Location_Tit Mellil
+434,cat__Location_Tiznit
+435,cat__Location_Touissit
+436,cat__Location_Tétouan
+437,cat__Location_Youssoufia
+438,cat__Location_Zag
+439,cat__Location_Zagora
+440,cat__Location_Zaida
+441,cat__Location_Zaouiat Sidi Kacem
+442,cat__Location_Zaouïat Cheikh
+443,cat__Location_Zaïo
+444,cat__Location_Zeghanghane
+445,cat__Location_Zemamra
+446,cat__Location_Zenata
+447,cat__Location_Ziaida
+448,cat__Location_Zoumi
+449,cat__Location_أكادير
+450,cat__Location_الجديدة
+451,cat__Location_الدار البيضاء
+452,cat__Location_الرباط
+453,cat__Location_القنيطرة
+454,cat__Location_المحمدية
+455,cat__Location_تطوان
+456,cat__Location_تمارة
+457,cat__Location_طنجة
+458,cat__Location_فاس
+459,cat__Location_مكناس
+460,cat__Location_وجدة
+461,gear__Gearbox_Manual
+462,model__Brand_Model_73 | 595
+463,model__Brand_Model_75 | florid
+464,model__Brand_Model_76 | 320
+465,model__Brand_Model_Alfa Romeo | 147
+466,model__Brand_Model_Alfa Romeo | 156
+467,model__Brand_Model_Alfa Romeo | 159
+468,model__Brand_Model_Alfa Romeo | GIULIA
+469,model__Brand_Model_Alfa Romeo | Giulietta
+470,model__Brand_Model_Alfa Romeo | Mito
+471,model__Brand_Model_Alfa Romeo | Stelvio
+472,model__Brand_Model_Alfa Romeo | tonale
+473,model__Brand_Model_Audi | 80
+474,model__Brand_Model_Audi | A1
+475,model__Brand_Model_Audi | A3
+476,model__Brand_Model_Audi | A4
+477,model__Brand_Model_Audi | A5
+478,model__Brand_Model_Audi | A6
+479,model__Brand_Model_Audi | A7
+480,model__Brand_Model_Audi | Q2
+481,model__Brand_Model_Audi | Q3
+482,model__Brand_Model_Audi | Q5
+483,model__Brand_Model_Audi | Q7
+484,model__Brand_Model_Audi | Q8
+485,model__Brand_Model_Audi | RS3
+486,model__Brand_Model_Audi | RSQ3
+487,model__Brand_Model_Audi | a1_sportback
+488,model__Brand_Model_Audi | a3_sportback
+489,model__Brand_Model_Audi | a5_sportback
+490,model__Brand_Model_Audi | q3_sportback
+491,model__Brand_Model_Audi | q5_sportback
+492,model__Brand_Model_Audi | sq5
+493,model__Brand_Model_Autres | Autres
+494,model__Brand_Model_BMW | M3
+495,model__Brand_Model_BMW | M5
+496,model__Brand_Model_BMW | Serie 1
+497,model__Brand_Model_BMW | Serie 2
+498,model__Brand_Model_BMW | Serie 2 coupé
+499,model__Brand_Model_BMW | Serie 3
+500,model__Brand_Model_BMW | Serie 3 coupé
+501,model__Brand_Model_BMW | Serie 4
+502,model__Brand_Model_BMW | Serie 4 gran coupé
+503,model__Brand_Model_BMW | Serie 5
+504,model__Brand_Model_BMW | Serie 7
+505,model__Brand_Model_BMW | X1
+506,model__Brand_Model_BMW | X3
+507,model__Brand_Model_BMW | X5
+508,model__Brand_Model_BMW | X6
+509,model__Brand_Model_BMW | serie_1_coupe
+510,model__Brand_Model_BMW | serie_2_gran_coupe
+511,model__Brand_Model_BMW | x5m
+512,model__Brand_Model_Changhe | Ideal
+513,model__Brand_Model_Chery | A113
+514,model__Brand_Model_Chery | QQ
+515,model__Brand_Model_Chery | Tiggo
+516,model__Brand_Model_Chevrolet | Aveo
+517,model__Brand_Model_Chevrolet | Captiva
+518,model__Brand_Model_Chevrolet | Cruze
+519,model__Brand_Model_Chevrolet | Optra
+520,model__Brand_Model_Chevrolet | Spark
+521,model__Brand_Model_Citroen | 2 CV
+522,model__Brand_Model_Citroen | AX
+523,model__Brand_Model_Citroen | Berlingo
+524,model__Brand_Model_Citroen | C-ELYSEE
+525,model__Brand_Model_Citroen | C-Elysée
+526,model__Brand_Model_Citroen | C1
+527,model__Brand_Model_Citroen | C15
+528,model__Brand_Model_Citroen | C3
+529,model__Brand_Model_Citroen | C3 Aircross
+530,model__Brand_Model_Citroen | C3 Picasso
+531,model__Brand_Model_Citroen | C4
+532,model__Brand_Model_Citroen | C4 CACTUS
+533,model__Brand_Model_Citroen | C4 Picasso
+534,model__Brand_Model_Citroen | C5
+535,model__Brand_Model_Citroen | C5 Aircross
+536,model__Brand_Model_Citroen | DS 4
+537,model__Brand_Model_Citroen | DS 5
+538,model__Brand_Model_Citroen | DS7
+539,model__Brand_Model_Citroen | Jumper
+540,model__Brand_Model_Citroen | Nemo
+541,model__Brand_Model_Citroen | SAXO
+542,model__Brand_Model_Citroen | XSARA
+543,model__Brand_Model_Citroen | Xsara Picasso
+544,model__Brand_Model_Citroen | ZX
+545,model__Brand_Model_Citroen | ami
+546,model__Brand_Model_Cupra | Formentor
+547,model__Brand_Model_DFSK | K01s
+548,model__Brand_Model_DS | DS 3 Crossback
+549,model__Brand_Model_DS | DS 7 Crossback
+550,model__Brand_Model_Dacia | Dokker
+551,model__Brand_Model_Dacia | Dokker Van
+552,model__Brand_Model_Dacia | Duster
+553,model__Brand_Model_Dacia | Lodgy
+554,model__Brand_Model_Dacia | Logan
+555,model__Brand_Model_Dacia | Logan Mcv
+556,model__Brand_Model_Dacia | Sandero
+557,model__Brand_Model_Dacia | sandero_stepway
+558,model__Brand_Model_Dacia | sandero_streetway
+559,model__Brand_Model_Daewoo | Lanos
+560,model__Brand_Model_Daihatsu | Sirion
+561,model__Brand_Model_Daihatsu | Terios
+562,model__Brand_Model_Daihatsu | YRV
+563,model__Brand_Model_Dodge | Avenger
+564,model__Brand_Model_Dodge | Caliber
+565,model__Brand_Model_Fiat | 126
+566,model__Brand_Model_Fiat | 500
+567,model__Brand_Model_Fiat | 500C
+568,model__Brand_Model_Fiat | 500L
+569,model__Brand_Model_Fiat | 500X
+570,model__Brand_Model_Fiat | Albea
+571,model__Brand_Model_Fiat | BRAVA
+572,model__Brand_Model_Fiat | Bravo
+573,model__Brand_Model_Fiat | Doblo
+574,model__Brand_Model_Fiat | Ducato
+575,model__Brand_Model_Fiat | FIORINO
+576,model__Brand_Model_Fiat | FREEMONT
+577,model__Brand_Model_Fiat | GRANDE PUNTO
+578,model__Brand_Model_Fiat | Linea
+579,model__Brand_Model_Fiat | Palio
+580,model__Brand_Model_Fiat | Panda
+581,model__Brand_Model_Fiat | Punto
+582,model__Brand_Model_Fiat | Siena
+583,model__Brand_Model_Fiat | TIPO
+584,model__Brand_Model_Fiat | Uno
+585,model__Brand_Model_Fiat | doblo_classic
+586,model__Brand_Model_Fiat | doblo_panorama
+587,model__Brand_Model_Fiat | fullback
+588,model__Brand_Model_Fiat | punto_classic
+589,model__Brand_Model_Fiat | tipo_hatchback
+590,model__Brand_Model_Ford | C-Max
+591,model__Brand_Model_Ford | CONNECT
+592,model__Brand_Model_Ford | COUGAR
+593,model__Brand_Model_Ford | ESCORT
+594,model__Brand_Model_Ford | Ecosport
+595,model__Brand_Model_Ford | Fiesta
+596,model__Brand_Model_Ford | Focus
+597,model__Brand_Model_Ford | Fusion
+598,model__Brand_Model_Ford | Ka
+599,model__Brand_Model_Ford | Kuga
+600,model__Brand_Model_Ford | Mondeo
+601,model__Brand_Model_Ford | Mustang
+602,model__Brand_Model_Ford | Ranger
+603,model__Brand_Model_Ford | Tourneo
+604,model__Brand_Model_Ford | Transit
+605,model__Brand_Model_Ford | fusion_berline
+606,model__Brand_Model_Ford | mustang_cabriolet
+607,model__Brand_Model_Honda | Accord
+608,model__Brand_Model_Honda | CR-V
+609,model__Brand_Model_Honda | City
+610,model__Brand_Model_Honda | Civic
+611,model__Brand_Model_Honda | Jazz
+612,model__Brand_Model_Honda | civic_berline
+613,model__Brand_Model_Honda | civic_coupe
+614,model__Brand_Model_Hyundai | Accent
+615,model__Brand_Model_Hyundai | Atos
+616,model__Brand_Model_Hyundai | Atos Prime
+617,model__Brand_Model_Hyundai | CRETA
+618,model__Brand_Model_Hyundai | Elantra
+619,model__Brand_Model_Hyundai | Grand i10
+620,model__Brand_Model_Hyundai | H-1
+621,model__Brand_Model_Hyundai | H-100
+622,model__Brand_Model_Hyundai | Ioniq Hybrid
+623,model__Brand_Model_Hyundai | SONATA
+624,model__Brand_Model_Hyundai | Santa Fe
+625,model__Brand_Model_Hyundai | TERRACAN
+626,model__Brand_Model_Hyundai | Tucson
+627,model__Brand_Model_Hyundai | grand_santa_fe
+628,model__Brand_Model_Hyundai | i 10
+629,model__Brand_Model_Hyundai | i 20
+630,model__Brand_Model_Hyundai | i 30
+631,model__Brand_Model_Hyundai | i 40
+632,model__Brand_Model_Hyundai | ix 35
+633,model__Brand_Model_Hyundai | kona
+634,model__Brand_Model_Isuzu | D-MAX
+635,model__Brand_Model_Jaguar | E-PACE
+636,model__Brand_Model_Jaguar | F-PACE
+637,model__Brand_Model_Jaguar | XE
+638,model__Brand_Model_Jaguar | XF
+639,model__Brand_Model_Jaguar | XJ
+640,model__Brand_Model_Jeep | Cherokee
+641,model__Brand_Model_Jeep | Compass
+642,model__Brand_Model_Jeep | Grand Cherokee
+643,model__Brand_Model_Jeep | Renegade
+644,model__Brand_Model_Jeep | Wrangler
+645,model__Brand_Model_Kia | CARNIVAL
+646,model__Brand_Model_Kia | Carens
+647,model__Brand_Model_Kia | Ceed
+648,model__Brand_Model_Kia | Cerato
+649,model__Brand_Model_Kia | K5
+650,model__Brand_Model_Kia | Niro
+651,model__Brand_Model_Kia | Optima
+652,model__Brand_Model_Kia | Picanto
+653,model__Brand_Model_Kia | Rio
+654,model__Brand_Model_Kia | Seltos
+655,model__Brand_Model_Kia | Sorento
+656,model__Brand_Model_Kia | Soul
+657,model__Brand_Model_Kia | Sportage
+658,model__Brand_Model_Lancia | Ypsilon
+659,model__Brand_Model_Land Rover | Defender
+660,model__Brand_Model_Land Rover | Discovery
+661,model__Brand_Model_Land Rover | Discovery Sport
+662,model__Brand_Model_Land Rover | Freelander
+663,model__Brand_Model_Land Rover | Range Rover
+664,model__Brand_Model_Land Rover | Range Rover Evoque
+665,model__Brand_Model_Land Rover | Range Rover Sport
+666,model__Brand_Model_Land Rover | Velar
+667,model__Brand_Model_Land Rover | range_rover_velar
+668,model__Brand_Model_Land Rover | range_rover_vogue
+669,model__Brand_Model_MINI | Mini
+670,model__Brand_Model_MINI | cooper
+671,model__Brand_Model_MINI | country man
+672,model__Brand_Model_MINI | one
+673,model__Brand_Model_Mahindra | Scorpion
+674,model__Brand_Model_Mahindra | kuv_100
+675,model__Brand_Model_Maserati | Ghibli
+676,model__Brand_Model_Maserati | Levante
+677,model__Brand_Model_Mazda | 2
+678,model__Brand_Model_Mazda | 3
+679,model__Brand_Model_Mazda | 323
+680,model__Brand_Model_Mazda | 6
+681,model__Brand_Model_Mercedes-Benz | 190
+682,model__Brand_Model_Mercedes-Benz | 207D
+683,model__Brand_Model_Mercedes-Benz | 210
+684,model__Brand_Model_Mercedes-Benz | 220
+685,model__Brand_Model_Mercedes-Benz | 240
+686,model__Brand_Model_Mercedes-Benz | 250
+687,model__Brand_Model_Mercedes-Benz | 270
+688,model__Brand_Model_Mercedes-Benz | 280
+689,model__Brand_Model_Mercedes-Benz | 300
+690,model__Brand_Model_Mercedes-Benz | 310D
+691,model__Brand_Model_Mercedes-Benz | CLASSE C COUPE
+692,model__Brand_Model_Mercedes-Benz | CLASSE GLC COUPE
+693,model__Brand_Model_Mercedes-Benz | CLASSE GLK
+694,model__Brand_Model_Mercedes-Benz | CLASSE ML
+695,model__Brand_Model_Mercedes-Benz | Classe A
+696,model__Brand_Model_Mercedes-Benz | Classe B
+697,model__Brand_Model_Mercedes-Benz | Classe C
+698,model__Brand_Model_Mercedes-Benz | Classe CLA
+699,model__Brand_Model_Mercedes-Benz | Classe CLS
+700,model__Brand_Model_Mercedes-Benz | Classe E
+701,model__Brand_Model_Mercedes-Benz | Classe G
+702,model__Brand_Model_Mercedes-Benz | Classe GLA
+703,model__Brand_Model_Mercedes-Benz | Classe GLC
+704,model__Brand_Model_Mercedes-Benz | Classe GLE
+705,model__Brand_Model_Mercedes-Benz | Classe S
+706,model__Brand_Model_Mercedes-Benz | Sprinter
+707,model__Brand_Model_Mercedes-Benz | Vito
+708,model__Brand_Model_Mercedes-Benz | classe_a_berline
+709,model__Brand_Model_Mercedes-Benz | classe_cla_amg
+710,model__Brand_Model_Mercedes-Benz | classe_e_coupe
+711,model__Brand_Model_Mercedes-Benz | classe_gle_coupe
+712,model__Brand_Model_Mitsubishi | L200
+713,model__Brand_Model_Mitsubishi | canter
+714,model__Brand_Model_Mitsubishi | colt
+715,model__Brand_Model_Mitsubishi | lancer
+716,model__Brand_Model_Mitsubishi | outlander
+717,model__Brand_Model_Mitsubishi | pajero
+718,model__Brand_Model_Mitsubishi | pajero sport
+719,model__Brand_Model_Mitsubishi | pick up
+720,model__Brand_Model_Nissan | ALMERA
+721,model__Brand_Model_Nissan | Juke
+722,model__Brand_Model_Nissan | Micra
+723,model__Brand_Model_Nissan | Murano
+724,model__Brand_Model_Nissan | NOTE
+725,model__Brand_Model_Nissan | Navara
+726,model__Brand_Model_Nissan | Pathfinder
+727,model__Brand_Model_Nissan | Qashqai
+728,model__Brand_Model_Nissan | X-Trail
+729,model__Brand_Model_Nissan | pick up
+730,model__Brand_Model_Nissan | primera
+731,model__Brand_Model_Opel | ADAM
+732,model__Brand_Model_Opel | Astra
+733,model__Brand_Model_Opel | COMBO
+734,model__Brand_Model_Opel | Corsa
+735,model__Brand_Model_Opel | Crossland X
+736,model__Brand_Model_Opel | Grandland X
+737,model__Brand_Model_Opel | Insignia
+738,model__Brand_Model_Opel | MOKKA
+739,model__Brand_Model_Opel | Vectra
+740,model__Brand_Model_Opel | Zafira
+741,model__Brand_Model_Peugeot | 106
+742,model__Brand_Model_Peugeot | 107
+743,model__Brand_Model_Peugeot | 108
+744,model__Brand_Model_Peugeot | 2008
+745,model__Brand_Model_Peugeot | 205
+746,model__Brand_Model_Peugeot | 206
+747,model__Brand_Model_Peugeot | 206 CC
+748,model__Brand_Model_Peugeot | 206+
+749,model__Brand_Model_Peugeot | 207
+750,model__Brand_Model_Peugeot | 208
+751,model__Brand_Model_Peugeot | 3008
+752,model__Brand_Model_Peugeot | 301
+753,model__Brand_Model_Peugeot | 306
+754,model__Brand_Model_Peugeot | 307
+755,model__Brand_Model_Peugeot | 307 CC
+756,model__Brand_Model_Peugeot | 307 SW
+757,model__Brand_Model_Peugeot | 308
+758,model__Brand_Model_Peugeot | 309
+759,model__Brand_Model_Peugeot | 405
+760,model__Brand_Model_Peugeot | 406
+761,model__Brand_Model_Peugeot | 407
+762,model__Brand_Model_Peugeot | 5008
+763,model__Brand_Model_Peugeot | 504
+764,model__Brand_Model_Peugeot | 508
+765,model__Brand_Model_Peugeot | 607
+766,model__Brand_Model_Peugeot | Bipper
+767,model__Brand_Model_Peugeot | Boxer
+768,model__Brand_Model_Peugeot | Expert
+769,model__Brand_Model_Peugeot | Partner
+770,model__Brand_Model_Peugeot | Rifter
+771,model__Brand_Model_Peugeot | Tepee
+772,model__Brand_Model_Porsche | Cayenne
+773,model__Brand_Model_Porsche | Macan
+774,model__Brand_Model_Porsche | Panamera
+775,model__Brand_Model_Porsche | cayenne_coupe
+776,model__Brand_Model_Renault | 12
+777,model__Brand_Model_Renault | 14
+778,model__Brand_Model_Renault | 19
+779,model__Brand_Model_Renault | Captur
+780,model__Brand_Model_Renault | Clio
+781,model__Brand_Model_Renault | EXPRESS
+782,model__Brand_Model_Renault | Espace
+783,model__Brand_Model_Renault | Fluence
+784,model__Brand_Model_Renault | Grand Scenic
+785,model__Brand_Model_Renault | Kadjar
+786,model__Brand_Model_Renault | Kangoo
+787,model__Brand_Model_Renault | Kangoo Express
+788,model__Brand_Model_Renault | Koleos
+789,model__Brand_Model_Renault | Laguna
+790,model__Brand_Model_Renault | Laguna Coupe
+791,model__Brand_Model_Renault | Latitude
+792,model__Brand_Model_Renault | Master
+793,model__Brand_Model_Renault | Megane
+794,model__Brand_Model_Renault | Megane 3
+795,model__Brand_Model_Renault | Megane Coupe
+796,model__Brand_Model_Renault | Megane Sedan
+797,model__Brand_Model_Renault | R11
+798,model__Brand_Model_Renault | R18
+799,model__Brand_Model_Renault | R19
+800,model__Brand_Model_Renault | R21
+801,model__Brand_Model_Renault | R4
+802,model__Brand_Model_Renault | R5
+803,model__Brand_Model_Renault | R9
+804,model__Brand_Model_Renault | Scenic
+805,model__Brand_Model_Renault | Super 5
+806,model__Brand_Model_Renault | Symbol
+807,model__Brand_Model_Renault | Talisman
+808,model__Brand_Model_Renault | Trafic
+809,model__Brand_Model_Renault | Twingo
+810,model__Brand_Model_Renault | arkana
+811,model__Brand_Model_Renault | express_van
+812,model__Brand_Model_Renault | kangoo_ze
+813,model__Brand_Model_Renault | megane_4
+814,model__Brand_Model_Rover | Serie 400
+815,model__Brand_Model_Seat | ALTEA XL
+816,model__Brand_Model_Seat | Arona
+817,model__Brand_Model_Seat | Ateca
+818,model__Brand_Model_Seat | Cordoba
+819,model__Brand_Model_Seat | Ibiza
+820,model__Brand_Model_Seat | Leon
+821,model__Brand_Model_Seat | Toledo
+822,model__Brand_Model_Seat | tarraco
+823,model__Brand_Model_Skoda | Fabia
+824,model__Brand_Model_Skoda | Kamiq
+825,model__Brand_Model_Skoda | Karoq
+826,model__Brand_Model_Skoda | Kodiaq
+827,model__Brand_Model_Skoda | Octavia
+828,model__Brand_Model_Skoda | RAPID
+829,model__Brand_Model_Skoda | Scala
+830,model__Brand_Model_Skoda | Superb
+831,model__Brand_Model_Skoda | Yeti
+832,model__Brand_Model_Smart | ForTwo
+833,model__Brand_Model_Ssangyong | Actyon
+834,model__Brand_Model_Ssangyong | Korando
+835,model__Brand_Model_Ssangyong | Kyron
+836,model__Brand_Model_Ssangyong | Rexton
+837,model__Brand_Model_Ssangyong | STAVIC
+838,model__Brand_Model_Suzuki | Alto
+839,model__Brand_Model_Suzuki | Carry
+840,model__Brand_Model_Suzuki | Celerio
+841,model__Brand_Model_Suzuki | Grand Vitara
+842,model__Brand_Model_Suzuki | JIMNY
+843,model__Brand_Model_Suzuki | Maruti
+844,model__Brand_Model_Suzuki | SX4
+845,model__Brand_Model_Suzuki | Swift
+846,model__Brand_Model_Suzuki | Vitara
+847,model__Brand_Model_Tesla | Model 3
+848,model__Brand_Model_Toyota | Auris
+849,model__Brand_Model_Toyota | Avensis
+850,model__Brand_Model_Toyota | Aygo
+851,model__Brand_Model_Toyota | C-HR
+852,model__Brand_Model_Toyota | Corolla
+853,model__Brand_Model_Toyota | Corolla verso
+854,model__Brand_Model_Toyota | Hi Ace
+855,model__Brand_Model_Toyota | Hilux
+856,model__Brand_Model_Toyota | Land Cruiser
+857,model__Brand_Model_Toyota | Prado
+858,model__Brand_Model_Toyota | RAV 4
+859,model__Brand_Model_Toyota | STARLET
+860,model__Brand_Model_Toyota | Tercel
+861,model__Brand_Model_Toyota | VERSO
+862,model__Brand_Model_Toyota | Yaris
+863,model__Brand_Model_Toyota | corolla_millenium
+864,model__Brand_Model_Toyota | corolla_prestige
+865,model__Brand_Model_Toyota | corolla_sport
+866,model__Brand_Model_Toyota | fortuner
+867,model__Brand_Model_Toyota | land_cruiser_prado
+868,model__Brand_Model_Volkswagen | Amarok
+869,model__Brand_Model_Volkswagen | Arteon
+870,model__Brand_Model_Volkswagen | Bora
+871,model__Brand_Model_Volkswagen | CC
+872,model__Brand_Model_Volkswagen | COCCINELLE
+873,model__Brand_Model_Volkswagen | Caddy
+874,model__Brand_Model_Volkswagen | Fox
+875,model__Brand_Model_Volkswagen | GOLF 2
+876,model__Brand_Model_Volkswagen | GOLF 3
+877,model__Brand_Model_Volkswagen | GOLF 4
+878,model__Brand_Model_Volkswagen | GOLF 5
+879,model__Brand_Model_Volkswagen | GOLF 6
+880,model__Brand_Model_Volkswagen | GOLF 7
+881,model__Brand_Model_Volkswagen | GOLF 8
+882,model__Brand_Model_Volkswagen | GOLF PLUS
+883,model__Brand_Model_Volkswagen | Gol
+884,model__Brand_Model_Volkswagen | Golf
+885,model__Brand_Model_Volkswagen | Jetta
+886,model__Brand_Model_Volkswagen | PASSAT CC
+887,model__Brand_Model_Volkswagen | Passat
+888,model__Brand_Model_Volkswagen | Polo
+889,model__Brand_Model_Volkswagen | SHARAN
+890,model__Brand_Model_Volkswagen | Tiguan
+891,model__Brand_Model_Volkswagen | Touareg
+892,model__Brand_Model_Volkswagen | Touran
+893,model__Brand_Model_Volkswagen | UP
+894,model__Brand_Model_Volkswagen | Vento
+895,model__Brand_Model_Volkswagen | polo_sedan
+896,model__Brand_Model_Volkswagen | t-roc
+897,model__Brand_Model_Volvo | C30
+898,model__Brand_Model_Volvo | S40
+899,model__Brand_Model_Volvo | S60
+900,model__Brand_Model_Volvo | S80
+901,model__Brand_Model_Volvo | S90
+902,model__Brand_Model_Volvo | V40
+903,model__Brand_Model_Volvo | XC40
+904,model__Brand_Model_Volvo | XC60
+905,model__Brand_Model_Volvo | XC90
+906,model__Brand_Model_Zotye | Nomad
+907,model__Brand_Model_infrequent_sklearn
+908,equipment__ABS
+909,equipment__Air Conditioning
+910,equipment__Airbags
+911,equipment__Alloy Wheels
+912,equipment__CD/MP3/Bluetooth
+913,equipment__Central Locking
+914,equipment__Cruise Control
+915,equipment__ESP
+916,equipment__Electric Windows
+917,equipment__Leather Seats
+918,equipment__Navigation System/GPS
+919,equipment__Onboard Computer
+920,equipment__Parking Sensors
+921,equipment__Rear Camera
+922,equipment__Speed Limiter
+923,equipment__Sunroof

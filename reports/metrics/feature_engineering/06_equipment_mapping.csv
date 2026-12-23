@@ -1,0 +1,17 @@
+Equipment,Feature
+ABS,Has_ABS
+Air Conditioning,Has_Air_Conditioning
+Airbags,Has_Airbags
+Alloy Wheels,Has_Alloy_Wheels
+CD/MP3/Bluetooth,Has_CD_MP3_Bluetooth
+Central Locking,Has_Central_Locking
+Cruise Control,Has_Cruise_Control
+ESP,Has_ESP
+Electric Windows,Has_Electric_Windows
+Leather Seats,Has_Leather_Seats
+Navigation System/GPS,Has_Navigation_System_GPS
+Onboard Computer,Has_Onboard_Computer
+Parking Sensors,Has_Parking_Sensors
+Rear Camera,Has_Rear_Camera
+Speed Limiter,Has_Speed_Limiter
+Sunroof,Has_Sunroof

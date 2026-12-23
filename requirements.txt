@@ -1,4 +1,4 @@
-﻿aiohappyeyeballs==2.7.1
+aiohappyeyeballs==2.7.1
 aiohttp==3.14.5
 aiosignal==1.4.0
 alembic==1.20.1
@@ -167,5 +167,6 @@ webcolors==25.10.0
 websocket-client==1.9.2
 Werkzeug==3.1.9
 widgetsnbextension==4.0.16
+xgboost==3.4.1
 yarl==1.25.1
 zipp==4.1.2

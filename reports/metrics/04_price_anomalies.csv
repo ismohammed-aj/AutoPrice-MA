@@ -1,0 +1,8 @@
+Condition,Count,Percentage (%)
+"Price below 1,000 MAD",475,0.622
+"Price below 5,000 MAD",557,0.729
+"Price below 10,000 MAD",697,0.912
+"Price above 500,000 MAD",1757,2.299
+"Price above 1,000,000 MAD",409,0.535
+"Price above 2,000,000 MAD",211,0.276
+"Price above 10,000,000 MAD",85,0.111

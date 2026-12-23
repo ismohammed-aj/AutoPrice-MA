@@ -1,0 +1,16 @@
+,Data Type,Non-Null Values,Missing Values,Unique Values,Missing Percentage (%)
+Brand,str,101895,1,81,0.0
+Model,str,101895,1,1049,0.0
+Year,str,101896,0,45,0.0
+Condition,str,98313,3583,7,3.52
+Mileage,str,101895,1,37,0.0
+Gearbox,str,101896,0,2,0.0
+Fiscal Power,str,101616,280,39,0.27
+Fuel,str,101896,0,6,0.0
+Equipment,str,101896,0,10551,0.0
+Number of Doors,float64,90481,11415,2,11.2
+Origin,str,89921,11975,4,11.75
+First Owner,str,87196,14700,2,14.43
+Location,str,101896,0,397,0.0
+Sector,str,101650,246,837,0.24
+Price,float64,76413,25483,1583,25.01

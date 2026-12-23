@@ -1,0 +1,9 @@
+{
+    "best_model": "XGBoost",
+    "run_id": "a7ca24fa7fd04e4baa4b45121086121f",
+    "selection_metric": "MAE",
+    "cv_mae": 24781.233984375,
+    "cv_rmse": 72477.06504478706,
+    "cv_r2": 0.7073830246925354,
+    "improvement_percentage": 68.31819145874147
+}

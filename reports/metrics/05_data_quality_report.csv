@@ -1,0 +1,10 @@
+Quality Issue,Affected Features,Priority,Proposed Action
+Missing target values,Price,Critical,Exclude from supervised training
+Missing feature values,"First Owner, Origin, Condition, etc.",High,Apply appropriate imputation
+Exact duplicates,All columns,High,Remove exact duplicates
+Extremely low prices,Price,Critical,Investigate business rules
+Extremely high prices,Price,Critical,Investigate business rules
+Incorrect numerical formats,"Year, Mileage, Fiscal Power",High,Extract numerical information
+High cardinality,"Model, Location, Sector",Medium,Evaluate encoding strategies
+Complex equipment representation,Equipment,High,Extract binary equipment features
+Potential categorical inconsistencies,"Brand, Model, Fuel",Medium,Standardize categorical values

@@ -1,0 +1,12 @@
+Feature,Feature_Type,Baseline_Encoding,Decision
+Brand,Nominal,OneHotEncoder,Retain
+Model,High cardinality,Replaced by Brand_Model,Exclude baseline
+Brand_Model,High cardinality,OneHotEncoder - min_frequency=10,Retain
+Condition,Categorical,OneHotEncoder,Compare ordinal
+Gearbox,Binary,OneHotEncoder - drop if binary,Retain
+Fuel,Nominal,OneHotEncoder,Retain
+Number of Doors,Discrete categorical,OneHotEncoder,Retain
+Origin,Nominal,OneHotEncoder,Retain
+First Owner,Binary with missing,OneHotEncoder,Retain
+Location,High cardinality,OneHotEncoder,Evaluate grouping
+Sector,High cardinality,Evaluate Location_Sector,Exclude baseline

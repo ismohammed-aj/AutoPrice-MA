@@ -1,0 +1,7 @@
+Feature,Feature_Type,Strategy,Missing_Indicator,Implementation
+Fiscal Power,Numerical,Median,True,SimpleImputer
+Number of Doors,Categorical,Explicit missing category,False,Constant category
+First Owner,Categorical,Explicit missing category,False,Constant category
+Origin,Categorical,Explicit missing category,False,Constant category
+Condition,Categorical,Explicit missing category,False,Constant category
+Sector,Categorical,Explicit missing category,False,Constant category

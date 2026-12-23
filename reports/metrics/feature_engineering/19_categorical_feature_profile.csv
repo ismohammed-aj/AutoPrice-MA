@@ -1,0 +1,12 @@
+Feature,Unique_Values,Missing_Values,Most_Frequent,Most_Frequent_Count,Most_Frequent_Percentage,Categories_Below_10,Observations_Below_10
+Brand_Model,945,0,Renault | Clio,2144,3.6314978234726194,500,1623
+Model,923,0,Clio,2144,3.6314978234726194,479,1592
+Sector,808,142,Toute la ville,10116,17.134436558884804,374,1523
+Location,356,0,Casablanca,15599,26.421517979640573,225,637
+Brand,73,0,Renault,7216,12.222429241687697,18,75
+Condition,7,1717,Excellent,24905,42.18398008096343,0,0
+Fuel,5,0,Diesel,46978,79.5711309473399,0,0
+Origin,4,6591,WW in Morocco,38662,65.48552651637054,0,0
+Gearbox,2,0,Manual,41498,70.28913091346398,0,0
+Number of Doors,2,5809,5.0,49857,84.44756855637799,0,0
+First Owner,2,7386,No,33470,56.69133962296109,0,0

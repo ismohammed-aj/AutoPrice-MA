@@ -1,0 +1,15 @@
+Metric,Value
+test_mae,20535.279293832336
+test_mse,5093880830.359288
+test_rmse,71371.42866973652
+test_r2,0.7007137805389484
+test_median_absolute_error,8646.4345703125
+test_mape,17.279191025038166
+test_p90_absolute_error,36476.69062500002
+test_within_5_percent,31.461663505824976
+test_within_10_percent,55.1612029260363
+test_within_20_percent,80.40503928474668
+test_within_30_percent,89.90111081007856
+negative_predictions,0.0
+training_seconds,23.091197199999442
+prediction_seconds,2.7880250999987766
